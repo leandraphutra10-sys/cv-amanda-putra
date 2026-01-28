@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: url("logo.png") no-repeat center center fixed;
+    background-size: cover;
+    background-color: #eef7f0;
+    color: #333;
+}
+
+/* Container */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Header */
+header {
+    background-color: #0b3c5d;
+    padding: 15px 20px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img {
+    width: 55px;
+    height: auto;
+    background: white;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+.logo-area h1 {
+    color: rgb(255, 255, 255);
+    font-size: 22px;
+    margin: 0;
+}
+
+/* Nav */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: #f39c12;
+    transition: width 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #f39c12;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* Hero */
+.hero {
+    background: rgba(255,255,255,0.9);
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #0b3c5d;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* Content */
+.content {
+    background: white;
+    margin: 25px auto;
+    max-width: 900px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.content h2 {
+    color: #0b3c5d;
+    border-left: 6px solid #f39c12;
+    padding-left: 10px;
+}
+
+/* Table */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.info-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.info-table td:first-child {
+    font-weight: bold;
+    width: 40%;
+    color: #0b3c5d;
+}
+
+/* Phone */
+.phone {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0b3c5d;
+}
+
+/* Footer */
+footer {
+    background-color: #0b3c5d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
